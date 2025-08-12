@@ -3,6 +3,9 @@
 
 Milk Tracker is a responsive ReactJS web app for tracking daily milk purchases. It works fully offline using localStorage and allows importing/exporting data as JSON.
 
+<img width="2878" height="1544" alt="image" src="https://github.com/user-attachments/assets/cfa7c3ee-16ff-4077-b401-cae9a26890b0" />
+
+
 ## Features
 - Responsive UI with Bootstrap 5 (via CDN)
 - All data stored in localStorage (no backend)
